@@ -14,5 +14,9 @@ accounts:
       uid: 65532
   run-as: nonroot
 
+entrypoint:
+  command: /usr/bin/curl
+
 archs:
   - x86_64
+  - arm64

@@ -1,0 +1,16 @@
+# apko build artifacts
+*.tar
+*.tar.gz
+
+# SBOMs (Software Bill of Materials)
+*.spdx.json
+*.cdx.json
+
+# Local keys (if you generate them locally)
+*.rsa
+*.rsa.pub
+
+# Standard OS/IDE noise
+.DS_Store
+.idea/
+.vscode/
